@@ -1,0 +1,32 @@
+/* Snow, ink, glacial blue and a small warm-metal accent. Motion belongs to breakthroughs. */
+:root{--realm-ink:#203c50;--realm-paper:#f4f9fc;--realm-line:#b8cdd9;--realm-ice:#4b829d;--realm-gold:#c5a367}
+.realm-entry{position:fixed;z-index:12;left:22px;bottom:128px;background:#203c50ed;color:#f4f9fc;border:1px solid #b8cdd9;padding:12px 19px;border-radius:5px;cursor:pointer;font:22px/1.4 'KaiTi','STKaiti',serif;box-shadow:0 3px 15px #16344935}
+.realm-entry.ready{border-color:var(--realm-gold);color:#ffe4aa}
+.realm-dialog{box-sizing:border-box;width:min(660px,calc(100vw - 24px));max-height:90dvh;margin:auto;padding:25px;border:1px solid var(--realm-line);border-radius:12px;background:var(--realm-paper);color:var(--realm-ink);font:18px/1.65 'Microsoft YaHei',sans-serif;overflow:auto;box-shadow:0 20px 80px #16344955}
+.realm-dialog::backdrop{background:#112c4170;backdrop-filter:blur(5px)}
+.realm-dialog *{box-sizing:border-box}.realm-dialog [hidden]{display:none!important}
+.realm-dialog h2,.realm-dialog h3,.realm-dialog p{margin:0 0 12px}.realm-dialog h2{font-size:25px}.realm-dialog h3{font-size:23px}
+.realm-top{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.realm-dialog button{font:inherit;color:var(--realm-ink);background:#e8f1f7;border:1px solid #91b0c1;border-radius:6px;padding:8px 15px;cursor:pointer}
+.realm-dialog button:disabled{opacity:.5;cursor:not-allowed}.realm-dialog button:hover:enabled{background:#dcebf4}
+.realm-dialog :focus-visible,.realm-entry:focus-visible{outline:3px solid #d59c45;outline-offset:3px}
+.realm-steps{display:flex;list-style:none;padding:12px 0;margin:12px 0 18px;gap:0;border-bottom:1px solid var(--realm-line)}
+.realm-steps li{flex:1;text-align:center;font:21px/1.8 'KaiTi','STKaiti',serif;color:#667f8d;border-bottom:3px solid transparent;padding-bottom:7px}
+.realm-steps li.current{color:#1e506b;border-color:#3c7895;font-weight:bold}.realm-steps li.passed{color:#43798b}
+.realm-current{text-align:center;padding:6px 0 20px}.realm-current #realmStage{font-size:17px;color:#547181}.realm-current #realmName{font:54px/1.5 'KaiTi','STKaiti',serif;letter-spacing:.16em;margin:0 0 0 .16em}.realm-current #realmMeaning{color:#547181}
+.realm-current progress{display:block;width:100%;height:10px;accent-color:#437b95;border:0;border-radius:10px;overflow:hidden;background:#dbe7ee;margin:8px 0}
+.realm-current progress::-webkit-progress-bar{background:#dbe7ee}.realm-current progress::-webkit-progress-value{background:#437b95}
+#realmBindForm{display:grid;gap:10px}#realmBindForm label{margin-top:8px}.realm-dialog input:not([type=checkbox]),.realm-dialog select{font:inherit;width:100%;min-width:0;padding:10px;border:1px solid var(--realm-line);border-radius:6px;background:white;color:var(--realm-ink)}
+.realm-dialog select{font-size:17px}.realm-check{display:flex;gap:10px;align-items:flex-start}.realm-check input{width:20px;height:20px;margin-top:5px;flex-shrink:0;accent-color:#437b95}
+.realm-actions{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}#realmBreak,#realmBind{background:#28566e;color:white}
+.realm-dialog details{border-top:1px solid var(--realm-line);padding-top:13px;margin-top:16px}.realm-dialog summary{cursor:pointer}.realm-dialog details p{margin-top:12px;font-size:16px}#realmStatus{font-size:17px;color:#335e75;min-height:1em}#realmStatus:empty{display:none}
+#realmBound strong{font-size:21px}#realmCriterionText{margin-top:8px}#realmTaskState{font-size:17px;color:#547181}.realm-task-target{outline:3px solid #4b829d;outline-offset:3px}
+.realm-break-banner{position:fixed;z-index:95;inset:25% 10% auto;text-align:center;color:white;text-shadow:0 3px 14px #153148;padding:30px;background:linear-gradient(90deg,transparent,#19394ddb,transparent);pointer-events:none;animation:realmReveal 4.8s ease both}
+.realm-break-banner b{display:block;font:64px/1.5 'KaiTi','STKaiti',serif;letter-spacing:.25em;padding-left:.25em}.realm-break-banner span{font:21px/1.6 'Microsoft YaHei',sans-serif}
+.realm-breaking .journey-clouds{animation:realmCloudPart 5s ease both!important}.realm-breaking .journey-clouds.far{animation-direction:reverse!important}
+.journey-camp.unlocked{pointer-events:all;cursor:pointer}.journey-camp.locked{opacity:.3}.journey-camp:focus{outline:none;filter:drop-shadow(0 0 6px #f3e5b4)}
+.realm-path-open{stroke:#dfedfc;stroke-width:4;stroke-opacity:.65;fill:none;stroke-linecap:round;pointer-events:none;filter:drop-shadow(0 0 3px #6da7c6)}
+@keyframes realmReveal{0%{opacity:0;transform:translateY(15px)}18%,75%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-10px)}}
+@keyframes realmCloudPart{to{transform:translate3d(40%,-20%,0);opacity:0}}
+@media(max-width:850px){.realm-entry{left:14px;top:105px;bottom:auto;font-size:19px;padding:9px 13px}.game-tasks .realm-entry{top:105px;left:14px}.realm-dialog{padding:18px}.realm-dialog h2{font-size:23px}.realm-steps li{font-size:19px}.realm-break-banner b{font-size:46px}}
+@media(prefers-reduced-motion:reduce){.realm-break-banner{animation:none}.realm-breaking .journey-clouds{animation:none!important}.realm-path-open{filter:none}}

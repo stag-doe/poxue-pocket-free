@@ -1,0 +1,188 @@
+/* Walnut #33271d / bronze #ae8951 / pine #384a38 / granite #d5c6a3 / daylight #fff5de.
+   KaiTi scene headings, Microsoft YaHei controls. One large landscape; quiet supporting UI. */
+.journey-scene{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:3/2;border-radius:12px;margin-bottom:20px;background:#465448;color:#fff5de;box-shadow:0 10px 26px #23302320}
+.journey-art,.journey-world{position:absolute;inset:0;width:100%;height:100%;display:block}.journey-art{object-fit:fill}.journey-world{z-index:1;pointer-events:none}
+.journey-heading{position:absolute;top:0;left:0;right:30%;padding:25px 24px 40px;background:linear-gradient(145deg,#182823bd,transparent 75%);text-shadow:0 2px 6px #142019}
+.journey-heading>span{font:16px 'Microsoft YaHei',sans-serif;letter-spacing:3px}.journey-heading h2{font:38px/1.4 'KaiTi','STKaiti',serif;margin:8px 0;color:#fff5de}.journey-heading p{font-size:16px;margin:0;line-height:1.6}
+.journey-hud{position:absolute;right:18px;bottom:18px;max-width:45%;padding:16px 18px;background:#172b24e8;border:1px solid #bfa87970;border-radius:8px;color:#f4edd9;z-index:2;backdrop-filter:blur(8px)}
+.journey-hud p{font:16px/1.55 'Microsoft YaHei',sans-serif;margin:0 0 8px}.journey-hud strong{font:30px 'KaiTi',serif}.journey-hud #journeyNext{font-size:15px;margin-top:10px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.journey-hud button,.ritual-enter,.ritual-close{font:16px/1.4 'Microsoft YaHei',sans-serif;color:#fff2d8;background:#3e5240;border:1px solid #b09c70;border-radius:6px;padding:9px 14px;cursor:pointer}
+.journey-hud button:hover,.ritual-enter:hover{background:#526749}.journey-scene :focus-visible,.ritual-card :focus-visible,.ritual-room :focus-visible{outline:3px solid #efc779;outline-offset:3px}
+.walker-leg{fill:none;stroke:#333c36;stroke-width:7;stroke-linecap:round;transform-origin:0 -22px}.walker-arm{fill:none;stroke:#c28b52;stroke-width:6;stroke-linecap:round;transform-origin:0 -42px}
+.walking .walker-leg.a,.walking .walker-arm.b{animation:mountainStep .68s ease-in-out infinite alternate}.walking .walker-leg.b,.walking .walker-arm.a{animation:mountainStep .68s ease-in-out infinite alternate-reverse}.walking .walker-body{animation:mountainBob .34s ease-in-out infinite alternate}
+@keyframes mountainStep{from{transform:rotate(-17deg)}to{transform:rotate(20deg)}}@keyframes mountainBob{to{transform:translateY(-2px)}}
+.shanhe #shFocus.ritual-card,#shFocus.ritual-card{background:#2b261ff5!important;color:#ead9b9;border:1px solid #685640!important;padding:0 0 18px;overflow:hidden;position:relative;text-align:center}
+.shanhe #shFocus.ritual-card .duo-title,.ritual-card .duo-title{color:#f0ddb7;font:27px 'KaiTi',serif;margin:18px 18px 8px;text-align:left}
+.ritual-enter{position:absolute;right:12px;top:12px;background:#4d402d;padding:7px 10px;font-size:14px}
+.ritual-card .mode-sw{margin:0 auto 12px!important;border-color:#736047!important}.ritual-card .mode-sw span{color:#ded0b5!important;font-size:14px!important}.ritual-card .mode-sw span.on{background:#6a583b!important;color:#fff7e4!important}
+.ritual-scene{height:275px;position:relative;background:#372c23 url('temple.png') center 55%/cover;isolation:isolate;overflow:hidden;--remaining:1}
+.ritual-scene::after{content:'';position:absolute;inset:70% 0 0;background:linear-gradient(transparent,#2b261f);pointer-events:none}.ritual-light{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 80%,#f7bd5115,transparent 55%)}
+.ritual-object{position:absolute;width:400px;height:330px;left:50%;bottom:-12px;transform:translateX(-50%);z-index:1;pointer-events:none}.ritual-object canvas{position:absolute;inset:0;width:400px;height:330px}
+.incense-stick{position:absolute;left:198px;bottom:82px;width:4px;height:calc(160px * var(--remaining));background:linear-gradient(90deg,#563418,#b28751 50%,#614120);border-radius:2px 2px 0 0;box-shadow:2px 0 3px #0006;transition:height 1s linear}
+.incense-ember{display:none;position:absolute;top:-3px;left:0;width:4px;height:5px;border-radius:50%;background:#ffca72;box-shadow:0 0 3px 1px #ff6c2a,0 0 11px 4px #ff86255e}.burning .incense-ember{display:block;animation:emberGlow 3.6s ease-in-out infinite}.incense-ash{display:none;position:absolute;width:4px;height:7px;top:-9px;background:linear-gradient(90deg,#888072,#dbd0bb,#777165);border-radius:2px 1px 0 0}.burning .incense-ash{display:block}
+@keyframes emberGlow{50%{filter:brightness(.78);box-shadow:0 0 2px 1px #ff6c2a,0 0 8px 3px #ff86253e}}
+.incense-bowl{position:absolute;left:151px;bottom:43px;width:98px;height:43px;background:radial-gradient(ellipse at 35% 20%,#ae8c50,transparent 55%),linear-gradient(90deg,#342b1d,#78613d 35%,#493b28 75%,#251e16);border-radius:9px 9px 43px 43px;box-shadow:inset 0 -5px 8px #0f140e88,0 7px 7px #0006;border:1px solid #997a48}
+.incense-bowl::before{content:'';position:absolute;left:-3px;right:-3px;top:-7px;height:14px;border:3px solid #b59559;border-radius:50%;background:radial-gradient(ellipse,#a3987e,#625b4a);box-shadow:inset 0 3px 4px #0008}.incense-bowl::after{content:'';position:absolute;left:21px;right:21px;bottom:-6px;height:7px;background:linear-gradient(90deg,#53432c,#ad8b50,#4f3d26);border-radius:0 0 5px 5px}.incense-bowl i{position:absolute;left:20px;right:20px;top:15px;height:13px;border:1px solid #a78a4f60;border-radius:50%}
+.ritual-caption{position:absolute;z-index:2;bottom:8px;left:0;width:100%;font:16px 'KaiTi',serif;color:#f3e3c4;text-shadow:0 1px 5px #000}
+.shanhe #shFocus.ritual-card #incTime,.ritual-card #incTime{color:#f6e6c5;background:none;border:none;border-radius:0;width:auto;height:auto;min-height:0;padding:0;margin:10px 8px;font:26px/1.5 'Microsoft YaHei',sans-serif;display:block}.ritual-card #incTime::before{display:none!important}.ritual-card .inc-bar{margin:8px 22px;background:#574c3c!important;border:0;height:3px}.ritual-card .inc-bar i{background:#c1a064!important}.ritual-card #incBtns{gap:10px;justify-content:center}
+.shanhe .ritual-card .gbtn,.ritual-card .gbtn{color:#fae6bc;border-color:#a58a56;background:#5c4d32}.ritual-card .ritual-state{font-size:15px;line-height:1.7;color:#d7c8ac;margin:12px 18px 0}.ritual-card .sh-focus-help{margin:12px 18px 0}.ritual-card .sh-focus-help summary,.shanhe .ritual-card #incNote{color:#bcae97!important}
+.ritual-room{padding:0;border:1px solid #91754d;border-radius:12px;background:#2b261f;width:min(1000px,94vw);max-height:94vh;overflow:auto;color:#f6e8cf}.ritual-room::backdrop{background:#100f0deb;backdrop-filter:blur(5px)}.ritual-room #shFocus.ritual-card{border:0!important;padding-top:6px}.ritual-room .ritual-scene{height:min(54vh,520px);background-position:center 62%}.ritual-room .ritual-object{transform:translateX(-50%) scale(1.35);transform-origin:50% 100%;bottom:8px}.ritual-room .ritual-caption{bottom:14px}.ritual-room .ritual-enter{display:none}.ritual-close{position:absolute;right:16px;top:16px;z-index:4;background:#292b23e8}.ritual-room .duo-title{padding-right:220px}.ritual-room .sh-focus-help{max-width:650px;margin:12px auto!important;padding:0 20px}.ritual-room .ritual-state{margin-top:6px}
+@media(max-width:720px){.journey-heading{padding:15px 14px 28px}.journey-heading>span{font-size:13px}.journey-heading h2{font-size:26px;margin:3px 0}.journey-heading p{font-size:13px;max-width:155px}.journey-hud{right:9px;bottom:9px;padding:10px;max-width:48%}.journey-hud p{font-size:13px;margin:0 0 3px}.journey-hud strong{font-size:22px}.journey-hud #journeyNext{display:none}.journey-hud button{font-size:14px;padding:6px 8px;margin-top:6px}.ritual-scene{height:300px}.ritual-room .ritual-scene{height:44vh}.ritual-room .ritual-object{transform:translateX(-50%)}.ritual-room .duo-title{padding-right:0;margin-top:58px!important}.ritual-close{font-size:14px;top:12px}}
+.ritual-room{margin:auto;inset:0}
+@media(prefers-reduced-motion:reduce){.journey-scene *,.ritual-card *{animation:none!important;transition:none!important}}
+
+/* Task workspace: the same mountain world, with a quiet side journal.
+   Pine #2f5e49, sky #a9c8d9, stone #d9d8cf, snow #f7faf7, ink #243c35.
+   Keep the existing YaHei task text and KaiTi scene labels; motion answers a check. */
+.task-halves{display:inline-flex;gap:7px;flex:0 0 auto;align-items:center}
+.task-halves button{width:48px;min-height:42px;border:1px solid #829b8c;border-radius:5px;background:#f4f8f5;color:#3d6251;font:18px 'Microsoft YaHei',sans-serif;cursor:pointer}
+.task-halves button.complete{background:#315c47;color:#fff;border-color:#315c47}
+.task-halves button:hover{box-shadow:0 0 0 3px #7eaa8d40}
+.task-halves button:focus-visible{outline:3px solid #b47825;outline-offset:3px}
+html.game-tasks body::before,html.game-tasks body::after{display:none!important}
+html.game-tasks body{background:#c7d6d5!important}
+html.game-tasks #journeyScene{display:block;position:fixed;inset:0 auto 0 0;width:calc(100% - 510px);height:100dvh;min-height:0;margin:0;z-index:1}
+html.game-tasks .wrap{position:relative;z-index:2;margin:0 0 0 auto;max-width:none;width:510px;min-height:100dvh;padding:18px 22px 60px;background:#f7faf7ed;box-shadow:-12px 0 45px #173f2d1a}
+html.game-tasks .wrap>header{min-height:0;margin:0 0 16px;padding:0 0 12px;gap:6px}
+html.game-tasks h1{font-size:30px;letter-spacing:1px}
+html.game-tasks .sh-motto{display:none}
+html.game-tasks .clockline{font-size:15px!important;margin:0}
+html.game-tasks .sh-layout{grid-template-columns:1fr;gap:18px}
+html.game-tasks .sh-side{grid-template-columns:1fr}
+html.game-tasks .card{padding:16px;background:#ffffffd9!important}
+html.game-tasks #shTasks{border:0!important;box-shadow:none;background:transparent!important;padding:0}
+html.game-tasks .quest{padding:12px}
+html.game-tasks .qhead{flex-wrap:wrap;gap:7px}
+html.game-tasks .qhead .name{min-width:100px;font-size:20px}
+html.game-tasks .qhead .wchip{font-size:13px}
+html.game-tasks .qhead .st{font-size:14px}
+html.game-tasks .panel-title .r{display:none}
+html.game-tasks #shProgress .card{padding:14px}
+html.game-tasks .hero-num .big{font-size:36px}
+html.game-tasks #pavilionEntrance,html.game-tasks .world-destinations,html.game-tasks #cameraTasks,html.game-tasks #cameraExpand{display:none}
+html.game-tasks .journey-controls{top:auto;bottom:24px;left:18px;right:auto;max-width:calc(100% - 36px);flex-wrap:wrap}
+html.game-tasks .journey-hint{bottom:88px;font-size:13px}
+html.game-tasks .journey-compass{top:24px;left:24px}
+html.game-tasks .journey-compass #journeyPlace{font-size:26px}
+html.game-tasks #worldReturn{margin-bottom:14px;font-size:15px;padding:7px 10px}
+html.game-tasks #openMap{display:none}
+html.game-tasks #cfgBtn{top:auto!important;right:18px!important;bottom:12px;z-index:20}
+html.game-tasks .add-task-wrap{line-height:2.4}
+html.game-tasks #openCorpus{font:16px 'Microsoft YaHei',sans-serif;padding:9px 12px;border:1px solid #a3b9aa;border-radius:7px;background:#f6faf6;color:#365b48}
+@media(max-width:850px){
+ html.game-tasks #journeyScene{width:100%;height:42dvh;min-height:240px}
+ html.game-tasks .wrap{width:100%;margin-top:max(240px,42dvh);padding:18px 16px 70px;border-radius:20px 20px 0 0}
+ html.game-tasks .journey-controls{bottom:12px;left:auto;right:12px;max-width:75%;padding:3px}
+ html.game-tasks .journey-controls button{font-size:13px;padding:5px 7px;min-height:34px}
+ html.game-tasks .journey-compass{left:16px;top:14px}
+ html.game-tasks .journey-compass #journeyPlace{font-size:21px}
+ html.game-tasks .journey-hint{display:none}
+ html.game-tasks .qhead .name{min-width:110px}
+}
+@media(prefers-reduced-motion:reduce){html.game-tasks .journey-clouds{animation:none!important}}
+html.game-tasks #worldReturn{position:fixed;left:20px;top:125px;z-index:6;background:#243e37d9;color:#fff3d4;border-color:#d3decc80}
+html.game-tasks .wrap>header{margin-bottom:10px;padding-bottom:8px}
+html.game-tasks #shProgress .hero-label{font-size:16px}
+html.game-tasks #shProgress .hero-num{margin:2px 0 4px}
+html.game-tasks #shProgress .hero-num .big{font-size:30px}
+html.game-tasks #shTasks .panel-title{font-size:23px;margin-bottom:8px}
+html.game-tasks #shTasks .round-rules{margin:0 0 8px}
+html.game-tasks #shTasks .add-task-wrap{margin-bottom:8px}
+@media(max-width:850px){html.game-tasks #worldReturn{position:static;background:#edf3e9;color:#35503c}}
+/* Interactive camera pass: landscape fills the viewport, UI sits at its edges. */
+.journey-scene{aspect-ratio:auto;height:clamp(500px,76vh,950px);border-radius:0;margin:0 0 24px;box-shadow:none;background:#304437}
+.journey-viewport{position:absolute;inset:0;overflow:hidden;cursor:grab;touch-action:none;outline-offset:-4px!important}
+.journey-viewport.dragging{cursor:grabbing}.journey-plane{position:absolute;top:0;left:0;width:1536px;height:1024px;transform-origin:0 0;will-change:transform;pointer-events:none}
+.journey-plane .journey-art,.journey-plane .journey-world{width:1536px;height:1024px;max-width:none;user-select:none;pointer-events:none}
+.journey-controls{position:absolute;right:18px;top:18px;z-index:5;display:flex;align-items:center;gap:4px;padding:5px;background:#1d2b27c9;backdrop-filter:blur(12px);border:1px solid #eee0b342;border-radius:9px;color:#fff4db}
+.journey-controls button,.journey-task-toggle{font:16px/1.5 'Microsoft YaHei',sans-serif;color:#fff4db;background:transparent;border:1px solid transparent;padding:7px 10px;cursor:pointer;border-radius:5px;min-height:40px}
+.journey-controls button:hover,.journey-controls button[aria-pressed=true]{background:#edddac28;border-color:#eeddb755}.journey-controls button:disabled{opacity:.35;cursor:default}.journey-controls output{font-size:14px;min-width:48px;text-align:center}
+.journey-compass{position:absolute;z-index:4;left:22px;top:20px;display:flex;flex-direction:column;gap:4px;color:#fff7e8;text-shadow:0 2px 5px #091e17,0 0 18px #17362a}
+.journey-compass #journeyPlace{font:23px 'KaiTi',serif;margin:0}.journey-compass #journeyPercent{font:15px 'Microsoft YaHei',sans-serif;font-weight:400}
+.journey-hint{position:absolute;bottom:20px;left:22px;color:#fff3d9;pointer-events:none;font-size:14px;text-shadow:0 1px 5px #15261e,0 0 10px #15261e;background:#182c2440;padding:5px 9px;border-radius:5px}
+.journey-task-toggle{position:absolute;bottom:15px;right:18px;z-index:5;background:#22362de6;border-color:#ddcca377;backdrop-filter:blur(10px)}
+.journey-hud{right:18px;bottom:72px;width:min(330px,80%);max-width:none;padding:17px;background:#1e3027eb;box-shadow:0 5px 22px #11251a44}.journey-hud #journeyNext{display:block!important;font-size:16px;margin-top:0}
+.journey-clouds{position:absolute;inset:0;pointer-events:none;z-index:2;opacity:.23;background:radial-gradient(ellipse 48% 15% at 5% 53%,#fff5df88,transparent 70%),radial-gradient(ellipse 40% 12% at 68% 61%,#edeedf99,transparent 75%);filter:blur(16px);animation:mountainClouds 34s ease-in-out infinite alternate;transform:translate3d(-4%,0,0)}
+.journey-clouds.far{opacity:.18;background:radial-gradient(ellipse 75% 9% at 48% 27%,#eef5ea99,transparent 75%);animation-duration:47s;animation-direction:alternate-reverse}
+@keyframes mountainClouds{to{transform:translate3d(5%,-3%,0)}}
+.journey-room{padding:0;margin:0;inset:0;width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border:0;overflow:hidden;background:#24332b}.journey-room::backdrop{background:#132017}.journey-room .journey-scene{height:100%;width:100%;margin:0;border-radius:0}
+.journey-room .journey-controls{top:max(18px,env(safe-area-inset-top));right:max(18px,env(safe-area-inset-right))}.journey-room .journey-task-toggle{bottom:max(18px,env(safe-area-inset-bottom))}
+@media(max-width:720px){.journey-scene{height:70vh;min-height:460px}.journey-controls{top:auto;bottom:66px;right:10px;left:10px;justify-content:center;gap:0;flex-wrap:wrap;padding:3px}.journey-controls button{font-size:14px;padding:6px 8px;min-height:42px}.journey-controls output{font-size:13px;min-width:40px}.journey-compass{left:16px;top:17px}.journey-compass #journeyPlace{font-size:23px}.journey-hint{font-size:12px;left:9px;bottom:23px;max-width:58%;line-height:1.5}.journey-task-toggle{right:12px;bottom:16px;font-size:15px}.journey-hud{bottom:125px;right:12px}.journey-room .journey-controls{top:auto;right:10px;bottom:70px}.journey-room .journey-scene{min-height:0}}
+@media(prefers-reduced-motion:reduce){.journey-clouds{animation:none!important}.journey-plane{will-change:auto}}
+.journey-plane .journey-art{filter:none!important}.journey-plane{filter:none!important}
+.journey-clouds{background:radial-gradient(ellipse 48% 15% at 5% 53%,#f1f6f888,transparent 70%),radial-gradient(ellipse 40% 12% at 68% 61%,#e8f0f699,transparent 75%)}
+.journey-camp{opacity:.62}.journey-camp path{fill:#cbd9d9;stroke:#304846;stroke-width:2.5;stroke-linejoin:round}.journey-camp circle{fill:#485e57}.journey-camp.reached{opacity:1}.journey-camp.reached path{fill:#e2c285;stroke:#394c36}.journey-camp.reached circle{fill:#eee1b9}
+#journeyHuman{overflow:hidden!important;filter:drop-shadow(1px 2px 1px #17282144)}
+.journey-stage-note{font:13px/1.5 'Microsoft YaHei',sans-serif;margin:3px 0 0;color:#edf4ec}
+.journey-chapters{border-top:1px solid #93aa9566;margin-top:14px;padding-top:10px;font-size:15px}.journey-chapters summary{cursor:pointer}.journey-chapter{display:grid;gap:6px;margin-top:12px}.journey-chapter progress{width:100%;height:7px;accent-color:#bcd1a5}
+/* A full scene landing screen. Task workspace is not below the landscape. */
+#journeyScene[hidden],#journeyNext[hidden]{display:none!important}
+.game-home body{overflow:hidden}.game-home .wrap,.game-home #openMap{display:none!important}
+.game-home body::before,.game-home body::after{display:none!important}
+.pavilion-entrance{white-space:nowrap;width:max-content}
+.game-home #journeyScene{height:100dvh;width:100%;min-height:0;margin:0}
+.game-home #cfgBtn{top:auto!important;bottom:22px;right:24px;z-index:8}
+.game-home #careBtn{bottom:80px!important}
+.game-home .journey-task-toggle{right:88px}
+.pavilion-entrance{position:absolute;z-index:6;transform:translate(-50%,-15%);display:grid;justify-items:center;gap:3px;padding:9px 15px;color:#fff5dd;background:#243e37e6;border:1px solid #e2cf9d;border-radius:6px;box-shadow:0 3px 18px #112c2366;cursor:pointer;text-shadow:0 1px 3px #132a22;font:22px 'KaiTi',serif}
+.pavilion-entrance span{font:32px/1 serif}.pavilion-entrance small{font:15px/1.5 'Microsoft YaHei',sans-serif}.pavilion-entrance:hover{background:#3b5d49;box-shadow:0 0 18px #e1d6ac70}
+.world-destinations{position:absolute;z-index:5;bottom:22px;left:50%;transform:translateX(-50%);display:flex;gap:10px;max-width:80%;justify-content:center}
+.world-destinations button,.world-return{font:17px/1.5 'Microsoft YaHei',sans-serif;padding:9px 14px;color:#fff3d4;background:#243e37ed;border:1px solid #a9b798;border-radius:6px;cursor:pointer}
+.world-return{margin:0 0 18px;background:#edf3e9;color:#35503c;border-color:#a5b79c}.journey-hint{bottom:82px}
+@media(max-width:720px){.world-destinations{bottom:14px;left:12px;right:70px;transform:none;max-width:none;gap:5px;flex-wrap:wrap;justify-content:flex-start}.world-destinations button{font-size:14px;padding:7px}.game-home .journey-controls{bottom:116px}.game-home .journey-task-toggle{bottom:172px}.game-home .journey-hint{bottom:208px}.game-home .journey-hud{bottom:223px}.game-home #careBtn{bottom:77px!important;right:12px}.game-home #cfgBtn{bottom:18px;right:12px}.pavilion-entrance{font-size:21px}}
+
+/* Continuous pages, not nested cards. Keep controls and scene artwork intact.
+   Snow #f4f9fc, ink #203c50, ice #4b829d, pale gold #c5a367.
+   KaiTi headings / YaHei body. Space marks sections; indentation marks children. */
+html body :is(.card,.quest,.subrow,.mini,.sh-period,.xm-item,.shop-it,.gate-card,
+ .hrow,.step,.gate-row,.cliff-box,.attr,.lv-badge,.journey-hud,
+ .sh-map-caption span,#playerCard,#dailyStrips,#careToast){
+ background:transparent!important;border:0!important;border-radius:0!important;
+ box-shadow:none!important;backdrop-filter:none!important;
+}
+html body :is(.card,#playerCard,#dailyStrips){padding:18px 0!important}
+html body :is(.quest,.shop-it,.gate-card,.hrow,.xm-item){padding:14px 0!important;margin:0!important}
+html body .quest+.quest,html body .shop-it+.shop-it,html body .hrow+.hrow{
+ border-top:1px solid #92aaa52e!important;
+}
+html body .subrow{margin:4px 0 0 14px!important;padding:10px 0 10px 13px!important;border-left:1px solid #92aaa554!important}
+html body .subrow:hover{transform:none}
+html body .course-head{margin-top:30px!important;margin-bottom:10px!important}
+html body .day-group+.day-group{margin-top:32px}
+html body :is(.shop-items,.gates){display:flex;flex-direction:column;gap:0}
+html body .shop-it:hover .n{text-decoration:underline;text-underline-offset:5px}
+html body .shop-it.worn .n::after{content:' · 已穿戴';font:16px 'Microsoft YaHei',sans-serif}
+html body :is(.journey-scene,.sh-map-viewport,.wrap){border-radius:0!important;box-shadow:none!important}
+html body .journey-hud{text-shadow:0 1px 4px #102a3a,0 0 12px #102a3a}
+html body .journey-hud::before{content:'';position:absolute;z-index:-1;inset:-60px;pointer-events:none;background:radial-gradient(ellipse,#102a3abf,transparent 70%)}
+html body :is(.chip:not(.btn),.season-tag,.line-chip,.day-head .tag,.worn-title){background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important}
+html body #playerCard .attr{padding:4px 12px 4px 0}
+/* Focus is a scene on the page, rather than a dark framed card. */
+html.shanhe body .wrap #shFocus.ritual-card{background:transparent!important;color:#203c50;border:0!important}
+html.shanhe body .wrap #shFocus :is(.duo-title,#incTime,.ritual-state,.sh-focus-help summary,#incNote){color:#36584d!important}
+html.shanhe body .wrap #shFocus .mode-sw span{color:#36584d!important}
+html.shanhe body .wrap #shFocus .mode-sw span.on{color:#fff7e4!important}
+html body .ritual-room{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;inset:0;margin:0;border:0;border-radius:0;box-shadow:none}
+/* Dialogs become full-page reading/working views. The close button stays. */
+html.shanhe body .overlay{background:#f4f9fc!important}
+html:not(.shanhe) body .overlay{background:#101d30!important}
+html body .overlay:has(.px-panel){background:#f4f9fc!important}
+html body .overlay .qcard{
+ background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+ width:min(860px,100%)!important;max-width:100%!important;max-height:100dvh!important;
+ padding:28px clamp(16px,4vw,36px)!important;animation:none!important;
+}
+html body dialog:not(.journey-room):not(.ritual-room){
+ box-sizing:border-box;inset:0;margin:0!important;width:100vw!important;max-width:100vw!important;
+ height:100dvh!important;max-height:100dvh!important;border:0!important;border-radius:0!important;
+ box-shadow:none!important;padding:24px max(18px,calc((100vw - 760px)/2))!important;
+ background:#f4f9fc!important;color:#203c50!important;overflow:auto;
+}
+html body dialog:not(.journey-room):not(.ritual-room)::backdrop{background:#f4f9fc;backdrop-filter:none}
+html body #careToast{text-shadow:0 0 5px white,0 0 10px white}
+@media(max-width:720px){
+ html body :is(.card,#playerCard,#dailyStrips){padding:14px 0!important}
+ html body .subrow{margin-left:8px!important;padding-left:10px!important}
+ html body .overlay .qcard{padding:20px 16px!important}
+ html body .px-grid{grid-template-columns:1fr}
+}
